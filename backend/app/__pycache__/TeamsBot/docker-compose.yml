@@ -1,0 +1,15 @@
+services:
+  mcp:
+    build: .
+    container_name: teams_mcp
+    restart: always
+    command: python mcp_server.py
+    ports:
+      - "5000:5000"   # MCP endpoint exposed to bot on host
+    environment:
+      SERVICENOW_INSTANCE: "https://dev272254.service-now.com/"
+      SERVICENOW_USER: "admin"
+      SERVICENOW_PASS: "JUjl2bO7u+*M"
+      RUNDECK_URL: "http://host.docker.internal:4440"   # 👈 Docker-to-host fix
+      RUNDECK_API_TOKEN: "yourtoken"
+      RUNDECK_JOB_ID: "job-uuid"

@@ -1,0 +1,9 @@
+aiohttp
+botbuilder-core
+botbuilder-schema
+fastapi
+uvicorn
+requests
+msrest
+azure-core
+dataclasses-json
